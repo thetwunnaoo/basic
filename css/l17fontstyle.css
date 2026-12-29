@@ -1,0 +1,118 @@
+/* At-Rules ( @ ) */
+/* @import url('https://fonts.googleapis.com/css2?family=Stick&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Akaya+Kanadaka&display=swap'); */
+
+/* content css  */
+@import url('./l17addfile.css');
+
+/* ttf  ( true type font ) */
+@font-face {
+    font-family: Stick;
+    src: url(./../fonts/Stick/Stick-Regular.ttf);   /* variable*/
+}
+
+@font-face {
+    font-family: Akaya Kanadaka;
+    src: url(./../fonts/Akaya_Kanadaka/AkayaKanadaka-Regular.ttf);
+}
+
+/* 
+Font Integration 
+    (i) Local Machine Integrate 
+    (ii) Global Integrate
+*/
+
+
+/* (i) Local Integrate  */
+
+/* universal selector  */
+/* *{
+    font-family: Arial;
+} */
+
+/* body{
+    font-family: Arial;
+} */
+
+/* .p1{
+    font-family: Arial;
+} */
+
+/* .p2{
+    font-family: 'Times New Roman';
+} */
+
+/* .p3{
+    font-family: Century,Arial,"Time New Romam";
+} */
+
+
+
+/* (ii) Global Integrate  */
+
+.p1,.p4{
+  font-family: "Stick", sans-serif;
+  font-weight: 400;        /* 100 to 900 */
+  font-style: normal;
+}
+
+.p2{
+  font-family: "Akaya Kanadaka", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.clickme{
+    text-decoration: none;
+    color: green;
+}
+
+/* pseudo class ( : ) */
+.clickme:hover{
+    text-decoration: underline;
+    color: blue;
+    font-size: 30px;
+}
+
+.clickme:visited{
+    color: red;
+}
+
+.clickme:active{
+    color: orange;
+}
+
+
+.menutext{
+    font-family: Arial;
+    background-color: green;
+    color: #ffff;
+    text-decoration: none;
+
+    /* padding: 10px; */
+
+    /* top&bottom   left&right */
+    /* padding: 10px 20px; */
+
+          /* top  right bottom left  */
+    /* padding: 10px 20px 30px 40px; */
+
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+
+    border-radius: 10px;
+
+    /* transition: all 5s; */
+    /* transition: background-color 5s; */
+    transition: background-color 5s,color 5s;
+}
+
+.menutext:hover{
+    background-color: orange;
+    color: #000;
+}
+
+

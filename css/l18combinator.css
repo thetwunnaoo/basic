@@ -1,0 +1,125 @@
+/* Descendant Selector ( space ) */
+/* ancsestor descendant{properties:value;} */
+
+/* =>tag to tag  */
+/* div span{
+    color: red;
+} */
+
+
+/* => mutil tags to tag  */
+/* div p span{
+    color: red;
+} */
+
+/* => tag to class  */
+/* div .address{
+    color: red;
+} */
+
+/* => mutil tags to class  */
+/* div span .address{
+    color: red;
+} */
+
+/* => mutil tags to same class  */
+/* div span small.name{
+    color: red;
+} */
+
+/* => class to class  */
+/* .bank .money{
+    color: red;
+} */
+
+/* .bank .currency{
+    color: red;
+} */
+
+/* => mutil class to class  */
+/* .bank .money .currency{
+    color: red;
+} */
+
+
+/* => class to tag  */
+/* .container b{
+    color: red;
+} */
+
+/* => class to mutil tags  */
+/* .container b span{
+    color: red;
+} */
+
+
+/* => same class */
+/* .car.jpn{
+    color: red;
+}
+
+.car.cn{
+    color: green;
+}
+
+.car.indo{
+    color: blue;
+}
+
+.car.us{
+    color: violet;
+} */
+
+
+/* => class to same class  */
+/* .vehicle .car.jpn{
+    color: red;
+}
+
+.vehicle .car.cn{
+    color: green;
+}
+
+.vehicle .car.indo{
+    color: blue;
+}
+
+.vehicle .car.us{
+    color: violet;
+} */
+
+
+/* => class to tag with group selector  */
+/* .div1 p,.div1 b{
+    color: red;
+} */
+
+
+/* => child selector ( > )  */
+/* .div2 > p{
+    color: red;
+} */
+
+/* .div3 > i{
+    color: red;
+} */
+
+/* .div2 > b{
+    color: red;
+} */
+
+/* .div2 > .div3{
+    color: red;
+} */
+
+
+/* => (i) general sibling selector ( ~ )  */
+/* .div4 ~ p{
+    color: red;
+} */
+
+
+/* => (ii) adjacent sibling selector :( + ) */
+.div7 + p{
+    color: red;
+}

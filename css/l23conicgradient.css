@@ -1,0 +1,51 @@
+.div1,.div2,.div3,.div4,.div5,.div6{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+}
+
+.div1{
+    background:conic-gradient(yellow,red,green,pink);
+}
+
+.div2{
+    background: conic-gradient(
+        #ffff00,
+        #cf1818,
+        #14d514,
+        #ec8596
+    );
+}
+
+.div3{
+    background: conic-gradient(
+        rgb(114, 214, 214),
+        rgb(207, 155, 24),
+        rgb(99, 146, 99),
+        rgb(181, 137, 144)
+    );
+}
+
+.div4{
+    background: conic-gradient(
+        hsl(151, 92%, 43%),
+        hsl(55, 82%, 50%),
+        hsl(187, 69%, 47%),
+        hsl(350, 71%, 61%)
+    );
+}
+
+.div5{
+    /* background: conic-gradient(
+        red 40%,
+        green 0% 50%,
+        blue 0% 80%,
+        yellow 0% 100%
+    ); */
+
+    background: conic-gradient(
+        red 33.3%,
+        green 0% 66.6%,
+        yellow 0% 100%
+    );
+}

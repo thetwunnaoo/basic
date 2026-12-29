@@ -1,0 +1,46 @@
+.textalign{
+    /* text-align: left; */
+    /* text-align: right; */
+    /* text-align: center; */
+    text-align: justify;
+}
+
+.textdecoration{
+    /* text-decoration: underline; */
+    /* text-decoration: line-through; */
+    text-decoration: overline;
+}
+
+a{
+    text-decoration: none;
+}
+
+.textline{
+    letter-spacing: 3px;
+    /* line-height: 30px; */
+    /* line-height: 3; */
+    line-height: 300%;
+}
+
+.textshadow{
+    /* short hand  */
+    /* h   v   b    c  */
+    /* hoz vtl blur color  */
+
+    /* text-shadow: 50px 0 3px red; */
+    /* text-shadow: -50px 0 3px red; */
+
+    /* text-shadow: 0 5px 3px red; */
+    /* text-shadow: 0 -5px 3px red; */
+
+    /* text-shadow: 5px 5px 3px red; */
+    /* text-shadow: -5px -5px 3px blue; */
+
+    /* text-shadow: -5px -5px 3px #10731d; */
+    /* text-shadow: -5px -5px 3px rgba(245, 40, 145, 0.8); */
+    /* text-shadow: -5px -5px 3px hsla(270, 100%, 80%, 1); */
+
+    text-shadow: 5px 0 3px red,0 5px 3px yellow,0 -5px 5px blue;
+
+
+}

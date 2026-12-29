@@ -1,0 +1,169 @@
+Website 
+
+Static Website ( Read Only )
+Dynamic Website ( Read and Write )
+ 
+Web Developer
+    Frontend Developer
+    Backend Developer
+    Database Developer
+
+tab 
+element 
+
+domain name => https://www.---- / http://www.-----
+
+HTML = ( HyperText Markup Language V5 )
+
+=> Comments
+    (i) Single line comment  <!-- note -->
+    (ii) Multi line comment  <!-- note --> 
+
+
+self closing tag
+<br/> = line break tag 
+<hr/> = horizontal ruler 
+<img /> = image
+<meta />
+
+
+
+Elements 
+ (i)block element 
+ (ii)inline element  
+
+Strandalone Attributes 
+checked  
+autofocus
+readonly
+disabled
+selected
+multiple
+hidden
+required
+controls
+loop
+
+HTML 
+    tags
+    attributes
+    values
+
+attributes='value'
+
+
+=> For phone, tablet devices (this tag makes your website responsive and mobile-frandly)
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+name='viewport' = the  visible area of the wed page on a device screen 
+
+width=device-width
+    this makes the width of the page match the screen's width (like the width of a phone of tablet)
+
+initial-scale=1.0   
+    initial zoom level when the page first loads
+    1.0 mean no zoom - it shows the page at 100% scale
+
+
+---------------------------------------------------------------------------
+
+=>CSS ( Cascading Style Sheets V3 )
+
+CSS integrate HTML 
+
+(i) internal style   ( in html file )
+(ii) inline style    ( in html file )
+(iii) exteranl style ( css file )
+
+
+CSS 
+    properties 
+    values
+
+selecter{
+    property:value;
+}
+
+=> Comments
+    (i) Single line comment     /*  comment  */
+    (ii) Multi line comment     /*  comment  */
+
+
+
+[] => array
+rgba(r,g,b,a) = function  function-name(parameter)  function-name(parameter,parameter)
+
+
+background-color            solidcolor
+background                  solidcolor      gradientcolor       image 
+background-image                            gradientcolor       image 
+
+---------------------------------------------------------------------------
+
+=> Javascript 
+
+=Integrate with HTML 
+
+internal 
+inline 
+exteranl
+
+
+=Data Type 
+  
+string       "" '' `` 
+number
+boolean      true=1 / false=0 
+
+
+(+)  sign 
+number + number = calculate
+string + number = concat 
+boolean + number = calculate
+string +    boolean = concat
+
+
+=Variable Name 
+(we can use letter, number, _ , $)
+const var let 
+
+let firstname = 'Aung Aung';  // recommand to use 
+let FirstName = 'Aung Aung';
+let FIRSTNAME = 'Aung Aung';
+let first_name = 'Aung Aung';
+let $firstname = 'Aung Aung';
+let name1 = 'Aung Aung'; // recommand to use 
+
+
+(We can't use)
+
+let first name 
+let first-name 
+let @firstname
+let 2name 
+
+
+=Comments 
+    (i) Single line comment     //
+    (ii) Multi line comment     /*   */
+
+
+= DOM ( Document Object Model )
+
+to access  Web Page (HTML Document)
+    (i) search 
+    (ii) create new element
+    (iii) edit 
+    (iv) remove 
+    (v) action to Events 
+
+
+getElementById()            = ID            (driect print = element)
+getElementsByClassName()    = Class
+getElementsByTagName()      = Tag 
+
+querySelector()             = ID, Class, Tag (driect print = element)
+
+querySelectorAll()          = ID, Class, Tag 
+    
+---------------------------------------------------------------------------     

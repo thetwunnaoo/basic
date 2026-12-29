@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+        <title> Navigator Properties and Methods </title>
+
+        <style type="text/css">
+            
+        </style>
+
+    </head>
+
+    <body>
+
+        <button type="button" onclick="clicktoclipboard('Hello Sir')">Click Me for Hello Sir</button>
+        <button type="button" onclick="clicktoclipboard('Hello Myanmar')">Click Me for Hello Myanmar</button>
+        
+        
+        <script type="text/javascript">
+
+            console.log(navigator.userAgent);
+            console.log(navigator.platform); // Linux x86_64
+            console.log(navigator.onLine); // ture  (if online = true, if offline = false)
+
+
+            // => Detect Browser (Method 1)
+            function detectbrowser(){
+
+                const useragent = navigator.userAgent;
+                console.log(useragent); // Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+
+                if(useragent.includes('Firefox')){
+                    return "Mozilla Firefox";
+                }else if(useragent.includes('OPR')){
+                    return "Opera";
+                }else if(useragent.includes('Edg')){
+                    return "Microsoft Edge";
+                }else if(useragent.includes('Safari') && !useragent.includes('Chrome')){
+                    return "Safari";
+                }else if(useragent.includes('Chrome') && !useragent.includes('OPR')){
+                    return "Google Chrome";
+                }else{
+                    return "Unknown Browser";
+                }
+
+            }
+
+            console.log('Browser : ',detectbrowser());
+
+
+            // => .test() // regular expression pattern
+            const pattern = /apple/;
+            console.log(pattern.test('I like apple')); // true
+            console.log(pattern.test('I like apples')); // true
+            console.log(pattern.test('I like Apple')); // false
+            console.log(pattern.test('I like APPLE')); // false
+            console.log(pattern.test('I like orange')); // false
+
+            const string = /^Hello/;
+            console.log(string.test('Hi Hello')); // false
+            console.log(string.test('Hello World')); // false
+            console.log(string.test('hello world')); // false
+
+
+            // => Detect OS (Method 2)
+            function detectos(){
+
+                const useragent = navigator.userAgent;
+
+                if(useragent.includes("Windows")) return "Windows";
+
+                if(useragent.includes("Mac") && !useragent.includes("iPhone")) return "masOS";
+
+                if(useragent.includes("Linux") && !useragent.includes("Android")) return "Linux";
+
+                if(useragent.includes("Android")) return "Android";
+
+                if((/iPhone|iPad/).test(useragent)) return "iOS";
+
+                return "Unknown OS";
+            }
+
+            console.log("Operating System : ",detectos());
+
+
+
+            // => Detect Device 
+            function ismobiledevice(){
+                return /Android|iPhone|iPad|Window Phone/.test(navigator.userAgent);
+            }
+
+            console.log("Device Type : ",ismobiledevice() ? "Mobile" : 'Desktop');
+
+
+            // => Clipboard (readText() | writeText())
+
+            // console.log(navigator.clipboard); // Clickboard{}
+            function clicktoclipboard(value){
+                navigator.clipboard.writeText(`${value}`)
+                .then(()=>console.log('Copied to clipboard'))
+                .catch(err=>console.log('Failed : ',err));
+            }
+
+
+            // navigator.clipboard.readText()
+            // .then(text=>console.log('Clipboard result : ',text))
+            // .catch(err=>console.error('Failed : ',err));
+
+
+            // => Battery 
+            navigator.getBattery()
+            .then((battery)=>{
+                console.log(`Battery Level : ${battery.level * 100}%`); // 0 to 1\
+                console.log(`Charging : ${battery.charging}`); // true and false
+                console.log(`Time to full : ${battery.chargingTime} seconds`);
+                console.log(`Time to empty : ${battery.dischargingTime} seconds`); 
+
+                battery.addEventListener('levelchange',()=>{
+                    console.log(`Battery Level : ${battery.level * 100}%`);
+                });
+
+                battery.addEventListener('chargingchange',()=>{
+                    console.log(`Charging State : ${battery.charging}`);
+                });
+            })
+            .catch(err=>console.log('Failed : ',err));   
+
+            
+            // => GEO Location 
+
+            // console.log(navigator.geolocation); // Geolocation {}
+
+            // => check permission status 
+            navigator.permissions.query({name : 'geolocation'})
+            .then(result=>{
+                // console.log(result);
+                console.log("Geolocation Permission : ",result.state); // granted, prompt, denied
+
+                navigator.geolocation.getCurrentPosition(position=>{
+                    // console.log(position);
+
+                    console.log('Latitude : ',position.coords.latitude);
+                    console.log("Longitude : ",position.coords.longitude);
+                },err=>console.log('Failed : ',err.message));
+            });
+
+
+        </script>
+       
+    </body>
+
+</html>
+
+<!-- 
+
+chrome   =  Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+chromium =  Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+firefox  =  Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/118.0 
+
+-->
+

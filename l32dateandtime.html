@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+        <title>Date And Time</title>
+
+        <style type="text/css">
+
+
+        </style>
+
+    </head>
+
+    <body>
+
+
+        <div>
+            <small>
+                © <span id="autoyear">2020</span> Cable News Network. A Warner Bros. Discovery Company. All Rights Reserved.
+                CNN Sans ™ & © 2016 Cable News Network.
+            </small>
+        </div>
+
+
+
+        <script type="text/javascript">
+
+
+            let mydate = new Date(); // class Object 
+
+            console.log(mydate); // Tue Sep 23 2025 16:12:16 GMT+0900 (Japan Standard Time)
+            console.log(typeof mydate); // object 
+            console.log(new Date()); // Tue Sep 23 2025 16:12:16 GMT+0900 (Japan Standard Time)
+
+            
+            console.log(new Date().getDate()); // 23
+
+            let getdate = new Date().getDate();
+            console.log(getdate); // 23 
+
+            let hour = new Date().getHours();
+            console.log(hour); // 17
+
+            let minute = mydate.getMinutes();
+            console.log(getdate); // 02 
+
+            let second = mydate.getSeconds();
+            console.log(second); // 23 
+
+            // 1s = 1000ms
+            let milllisecond = mydate.getMilliseconds();
+            console.log(milllisecond); // 923 
+
+            // 1s = 1000ms  ( Unix OS = 1970 )
+            // 1 jan 1970 > up to now  ( timestamp )
+            let time = mydate.getTime(); 
+            console.log(time); // 1758614658203
+
+            let now = Date.now();
+            console.log(now); // 1758615102057
+
+
+            // array index num 0 to 11 
+            //     0     1      2      3      4      5        6      7      8      9      10     11
+            // ['jan', 'feb', 'mar', 'apr', 'may', 'june', 'july', 'aug', 'sep', 'oct', 'nov', 'dec'] // lenght 12
+            let month = mydate.getMonth();
+            console.log(month); // 8 
+
+
+            // 0 to 6 
+            //    0      1      2      3      4      5      6
+            // ['sun', 'mon', 'tue', 'wed', 'thu', 'fri', 'sat'] // length 7
+            let day = mydate.getDay();
+            console.log(day); // 2 
+
+
+            let year = mydate.getFullYear();
+            console.log(year); // 2025
+
+            // Coordinate Universal Time (-12    +12)  (Japan=+9:00) (myanmar=+6:30)
+            let utcyear = mydate.getUTCFullYear();
+            console.log(utcyear); // 2025 
+
+
+            // document.getElementById('autoyear').textContent = utcyear;
+            // document.getElementById('autoyear').innerText = year;
+            document.getElementById('autoyear').innerHTML = year;
+  
+
+            // m d y h m s 
+            let birthday = new Date('7-10-2020'); // Fri Jul 10 2020 00:00:00 GMT+0900 (Japan Standard Time)
+                birthday = new Date('8-1-2020 11:35:01'); // Sat Aug 01 2020 11:35:01 GMT+0900 (Japan Standard Time)
+                birthday = new Date ("Aug-2-2023 11:35:01"); 
+                birthday = new Date ("Aug 2 2023 11:35:01");
+                birthday = new Date ("July 1 2024 11:35:01");
+                birthday = new Date ("5/10/2024 11:35:01"); // Fri May 10 2024 11:35:01 GMT+0900 (Japan Standard Time)
+
+
+            console.log(birthday);
+            console.log(birthday.getMonth()); // 4
+
+
+            birthday.setMonth(2); // Sun Mar 10 2024 11:35:01 GMT+0900 (Japan Standard Time)
+            birthday.setDate(15); // Fri Mar 15 2024 11:35:01 GMT+0900 (Japan Standard Time)
+            birthday.setFullYear(2025); // Sat Mar 15 2025 11:35:01 GMT+0900 (Japan Standard Time)
+
+            birthday.setHours(15); 
+            birthday.setMinutes(10);
+            birthday.setSeconds(59); // Sat Mar 15 2025 15:10:59 GMT+0900 (Japan Standard Time)
+
+            console.log(birthday); 
+
+
+
+
+           
+
+        </script>
+
+
+
+
+    </body>
+
+
+
+</html>

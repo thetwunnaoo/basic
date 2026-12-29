@@ -1,0 +1,78 @@
+=> Github
+https://github.com
+
+
+=> Git Download
+https://git-scm.com/downloads
+
+
+=> for Linux  
+sudo apt update
+sudo apt upgrade
+sudo apt install git 
+
+# check version
+git    or    git --version
+
+-------------------------------------------------------------
+
+=> Git Config 
+== ONE TIME config 
+
+git config --global user.name ' ' 
+git config user.name 
+
+git config --global user.email ' '
+git config user.email
+
+-------------------------------------------------------------
+
+=> Connect to Github Server (using SSH <Secure Shell>)
+
+== ONE TIME Config
+ssh-keygen   /// /home/mr-owl/.ssh/id_ed25519
+
+=> Get key after generate ( for linux | mac )
+method 1
+ls -l ~/.ssh
+cat ~/.ssh/id_rsa.pub
+
+method 2
+cd ~/.ssh
+ls -l
+
+=> Github key config
+github profile > Settings > SSH and GPG keys > New SSH key
+Title : your pc name
+Key Type : Anthentication Key 
+Key : your pub keys
+
+== Check SSH connection is succewssful or not 
+ssh -T git@github.com
+
+-------------------------------------------------------------
+
+=> Github ( code save )
+
+git init 
+git remote add origin 'your repo link'
+git branch -M main
+
+
+-----------------------
+
+git status 
+git add -A          git add *           git add .
+git status
+git commit -m "my first project"
+git status
+
+
+git push -u origin main     ( u mean = upstream )
+
+-------------------------------------------------------------
+
+=> Github (downloads)
+
+#clone 
+git clone "repo link" 

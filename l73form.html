@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+
+        <title>Boostrap Intro V5, Form</title>
+
+        <!-- boostrap css 1 | js 1 -->
+        <link href="./libs/bootstrap/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+
+        <!-- css select 2 css 1 | js 1 -->
+        <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+
+        <!-- flatpicker css 1 | js 1  -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+
+        <!-- include summernote css/js -->
+        <link href="https://cdn.jsdelivr.net/npm/summernote@0.9.0/dist/summernote-lite.min.css" rel="stylesheet">
+
+        
+        <style type="text/css">
+
+            
+
+        </style>
+
+    </head>
+
+    <body>
+
+        <div class="container">
+
+            <h1>Boostrap Form Elements</h1>
+
+            <form action="" method="" enctype="multipart/form-data">
+
+                <div class="row">
+
+                    <div class="col-md-6 col-sm-12 mb-3">
+                        <label for="firstname" class="form-label">First Name</label>
+                        <input type="text" name="firstname" id="firstname" class="form-control form-control-lg rounded-0" placeholder="Enter your firstname" />
+                    </div>
+
+                    <div class="col-md-6 col-sm-12 mb-3">
+                        <label for="lastname" class="form-label">Last Name</label>
+                        <input type="text" name="lastname" id="lastname" class="form-control form-control-md rounded-0" placeholder="Enter your lastname" />
+                    </div>
+
+                    <div class="col-md-6 col-sm-12 mb-3">
+                        <label for="age" class="form-label">Age</label>
+                        <input type="number" name="age" id="age" class="form-control form-control-sm rounded-0" placeholder="Enter your age" />
+                    </div>
+
+                    <div class="col-md-6 col-sm-12 mb-3">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" name="email" id="email" class="form-control rounded-0" placeholder="Enter your email" />
+                    </div>
+
+                    <div class="col-md-6 col-sm-12 mb-3">
+                        <label for="password" class="form-label">Password</label>
+                        <input type="password" name="password" id="password" class="form-control rounded-0" placeholder="Enter your password" />
+                    </div>
+
+                    <div class="col-md-6 col-sm-12 mb-3">
+                        <label for="color" class="form-label">Color Picker</label>
+                        <input type="color" name="color" id="color" class="form-control form-control-color" />
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label for="country" class="form-label">Country</label>
+                        <select name="country" id="country" class="form-select form-select-sm rounded-0">
+                            <option selected disabled>Choose Country</option>
+                            <option value="mm">Myanmar</option>
+                            <option value="th">Thailand</option>
+                            <option value="slk">Srilanka</option>
+                            <option value="indo">Indonesia</option>
+                        </select>
+
+                        <!-- 
+                        form-select-lg
+                        form-select-md
+                        form-select-sm  
+                        -->
+
+                    </div>
+
+
+                    <div class="col-md-6 mb-3">
+                        <label for="roles" class="form-label">Role</label>
+                        <select name="roles[]" id="roles" class="form-select rounded-0" size="2" multiple>
+                            <option value="am">Admin</option>
+                            <option value="mg">Manager</option>
+                            <option value="sup">Supervisor</option>
+                            <option value="ed">Editor</option>
+                            <option value="vr">Viewer</option>
+                            <option value="sub">Subscriber</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label for="searchcity" class="form-label">Search by city name</label>
+                        <input type="text" name="searchcity" id="searchcity" class="form-control" list="samplecities" />
+                        <datalist id="samplecities">
+                            <option value="Yangon">
+                            <option value="Mandalay">
+                            <option value="Bago">
+                            <option value="Mawlamyine">
+                        </datalist>                            
+                        </select>           
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label for="form-label">Gender</label>
+
+                        <div class="form-check">
+                            <input type="radio" name="gender" id="genderm" class="form-check-input" value="1" />
+                            <label for="genderm" class="form-check-label">Male</label>
+                        </div>
+
+                        <div class="form-check">
+                            <input type="radio" name="gender" id="genderf" class="form-check-input" value="2" />
+                            <label for="genderf" class="form-check-label">Female</label>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Fav Music</label>
+
+                        <div class="form-check">
+                            <input type="checkbox" name="favmusic" id="favpop" class="form-check-input" value="1" />
+                            <label for="favpop" class="form-check-label">Pop</label>
+                        </div>
+
+                        <div class="form-check">
+                            <input type="checkbox" name="favmusic" id="favrock" class="form-check-input" value="2" />
+                            <label for="favrock" class="form-check-label">Rock</label>
+                        </div>
+
+                        <div class="form-check">
+                            <input type="checkbox" name="favmusic" id="favhip" class="form-check-input" value="3" />
+                            <label for="favhip" class="form-check-label">HipHot</label>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-sm-12 mb-3">
+                        <label for="dob" class="form-label">Date of birth</label>
+                        <input type="date" name="dob" id="dob" class="form-control rounded-0" />
+                    </div>
+
+                    <div class="col-md-6 col-sm-12 mb-3">
+                        <label for="nrc" class="form-label">NRC</label>
+                        <input type="file" name="nrc" id="nrc" class="form-control rounded-0" />
+                    </div>
+
+                    <div class="col-md-6 col-sm-12 mb-3">
+                        <label for="score" class="form-label">Score</label>
+                        <input type="range" name="score" id="score" class="form-range rounded-0" min="0" max="100" step="5" value="0" />
+                    </div>
+
+                    <div class="col-md-6 col-sm-12 mb-3">
+                        <div class="input-group input-group-lg ">
+                            <span class="input-group-text rounded-0">@</span>
+                            <input type="text" name="username" id="username" class="form-control rounded-0" placeholder="Username" />
+                        </div>                            
+                    </div>
+
+                    <div class="col-md-6 col-sm-12 mb-3">
+                        <div class="input-group input-group-sm">
+                            <input type="text" name="useraccount id="useraccount" class="form-control rounded-0" placeholder="Useraccount" />
+                            <span class="input-group-text rounded-0">@icloud.com</span>                        
+                        </div>                            
+                    </div>
+
+                    <div class="col-md-12 mb-3">
+                        <label for="bio" class="form-label">Bio</label>
+                        <textarea name="bio" id="bio" class="form-control rounded-0" rows="3"></textarea>
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <div class="form-check form-switch">
+                            <input type="checkbox" name="agree" id="agree" class="form-check-input" value="1" />
+                            <label for="agree" class="form-check-label">I agree all the above regulation.</label>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-12 mb-3">
+                        <div class="d-flex justify-content-end">
+                            <button type="reset" class="btn btn-secondary btn-sm rounded-0 me-3">Cancel</button>
+                            <button type="submit" class="btn btn-success btn-sm rounded-0">Register</button>
+                        </div>                            
+                    </div>
+
+
+                </div>
+
+            </form>
+
+        </div>
+        
+
+        
+        <!-- boostrap css 1 | js 1 -->
+        <script src="./libs/bootstrap/js/bootstrap.bundle.min.js" type="text/javascript" ></script>
+        <!-- jQuery js 1 -->
+        <script src="./libs/jquery-3.7.1.js" type="text/javascript"></script>
+        <!-- css select 2 css 1 | js 1  -->
+        <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+        <!-- flatpicker css 1 | js  -->
+        <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+        <!-- include summernote css/js -->
+        <script src="https://cdn.jsdelivr.net/npm/summernote@0.9.0/dist/summernote-lite.min.js"></script>
+
+
+        <script type="text/javascript">
+
+            $(document).ready(function() {
+
+                // for role 
+                $('#roles').select2({
+                    placeholder:'Select Role'
+                });
+
+                // for dob 
+                $("#dob").flatpickr({
+                    // enableTime: true,
+                    // dateFormat: "Y-m-d H:i"
+
+                    // minDate: "2022-01"
+                    // minDate: "2022-10-20"
+
+                    // minDate: "today"
+                    // minDate: "2025-11-8"
+
+                    // maxDate: "today"
+                    // maxDate: "2022-1-10"
+                    maxDate: "2001"
+
+                });
+
+
+                // for bio 
+                $("#bio").summernote({
+                    placeholder: "Write something...",
+                    height: 100,
+                    toolbar: [
+                                ['font', ['bold', 'underline', 'clear']],
+                                ['color', ['color']],                                
+                                ['insert', ['link']]
+                            ]
+                });
+
+
+            });
+
+        </script>
+
+
+    </body>
+
+</html>
+
+<!-- 
+0 to 5 
+
+margin      =   m-5
+margin-top  =   mt-5
+margin-bottom=  mb-5
+margin-left =   ms-5
+margin-right=   me-5
+            =   mx-5
+            =   my-5
+            =   mx-auto
+            =   my-auto
+-->
+
+
+<!-- 
+0 to 5 
+
+padding      =   p-5
+padding-top  =   pt-5
+padding-bottom=  pb-5
+padding-left =   ps-5
+padding-right=   pe-5
+             =   px-5
+             =   py-5
+             =   px-auto
+             =   py-auto
+-->
+
+
+<!-- 127.0.0.1:5500/l71form.html -->

@@ -1,0 +1,32 @@
+/* Single Selector   */
+/* element selector  */
+h3{
+ color: blue;
+} 
+
+
+/* Group Selector ( , ) */
+h4,h5,h6{
+    color: steelblue;
+}
+
+
+/* Id Selector ( # ) */
+#myself{
+    color: violet;
+}
+
+#family,#country,#thi,#indo{
+    color: blue;
+    font-size: 20px;
+}
+
+
+/* Class Selector ( . ) */
+.phone{
+    color: red;
+}
+
+.fontlg{
+    font-size: 30px;
+}
